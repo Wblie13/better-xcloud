@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="web-app-version" content="main-1.0.2611.1623">
+<meta name="web-app-build-time" content="2026-11-17T07:35:23.809Z">
+<title>Play XBOX (mock)</title>
+<style>
+  body { margin: 0; background: #080808; color: #fff; font-family: sans-serif; }
+  .z-titlebar { position: fixed; top: 0; left: 0; right: 0; height: 48px; background: #111; z-index: 50; }
+  [role=toolbar] { display: flex; height: 48px; align-items: center; gap: 8px; }
+  [role=toolbar] > div { display: flex; align-items: center; gap: 8px; height: 48px; }
+  .justify-end { justify-content: flex-end; flex: 1; }
+  button { height: 38px; min-width: 38px; border-radius: 19px; border: 0; background: #2a2a2a; color: #fff; }
+  #app { padding-top: 60px; }
+</style>
+<script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+<div class="drag-region z-titlebar pointer-events-none fixed end-0 start-0 top-0 flex">
+  <div role="toolbar" aria-label="Application controls" class="drag-region flex h-full w-full flex-row items-center gap-2">
+    <div class="drag-region flex h-full flex-none items-center justify-start" style="flex:1;padding-left:12px">XBOX</div>
+    <div class="drag-region flex min-w-0 flex-1 flex-row items-center justify-center gap-2" style="flex:1"><input id="title-bar-search-input" placeholder="Search"></div>
+    <div class="drag-region flex h-full flex-none flex-row items-center justify-end gap-2">
+      <div class="no-drag-region pointer-events-auto shrink-0 empty:hidden"></div>
+      <div class="no-drag-region pointer-events-auto shrink-0 empty:hidden"><button id="title-bar-controller" aria-label="Controller not detected">C</button></div>
+      <div class="no-drag-region pointer-events-auto shrink-0 empty:hidden"></div>
+      <div class="no-drag-region pointer-events-auto shrink-0"><div class="relative isolate inline-flex"><span><button id="title-bar-notifications" aria-label="Notifications">N</button></span></div></div>
+      <div class="no-drag-region pointer-events-auto shrink-0"><button aria-label="Sign in" style="padding:0 16px">Sign in</button></div>
+      <div class="no-drag-region h-full shrink-0 ps-2" style="width:12px"></div>
+    </div>
+  </div>
+</div>
+<div id="app"><h1>Mock play.xbox.com home</h1></div>
+</body>
+</html>
