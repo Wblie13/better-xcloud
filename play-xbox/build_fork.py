@@ -76,7 +76,7 @@ R(
 // @namespace    better-xcloud-play-xbox-fork
 // @version      6.7.13-play.1
 // @description  Unofficial fork of Better xCloud 6.7.13 by redphx, adapted to the new play.xbox.com website
-// @author       redphx (original), VincentCardenas (play.xbox.com fork)
+// @author       redphx (original), VincentCardenas (play.xbox.com port), Wblie13 (integration)
 // @license      MIT
 // @homepageURL  {FORK_URL}
 // @supportURL   {FORK_URL}/issues
