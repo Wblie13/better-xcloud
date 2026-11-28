@@ -74,3 +74,8 @@ Use [this post](https://github.com/redphx/better-xcloud/discussions/131) for dis
 ## Disclaimers  
 - Use it at your own risk.
 - This project is not affiliated with Xbox in any way. All Xbox logos/icons/trademarks are copyright of their respective owners.
+
+
+## Experimental desktop support for `play.xbox.com`
+
+A separate desktop userscript port is available on the [`play-xbox-desktop-port` branch](https://github.com/Wblie13/better-xcloud/tree/play-xbox-desktop-port). It is based on Better xCloud 6.7.13 and does not replace this branch's existing source or build. See [the port's instructions](https://github.com/Wblie13/better-xcloud/blob/play-xbox-desktop-port/play-xbox/README.md) before installing.
